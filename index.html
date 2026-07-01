@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <title>Vinícius Gall Paes Leme | Portfólio</title>
+</head>
+
+<body>
+
+  <aside class="barra-lateral" id="sidebar">
+    <nav class="navbar">
+      <div class="header-aside">
+        <button class="btn-menu" id="btn-menu" data-tooltip="Abrir menu">
+          <i class="bi bi-layout-sidebar"></i>
+        </button>
+      </div> <!-- header-aside -->
+
+      <ul class="menu-aside">
+        <li>
+          <a href="#sobre" class="nav-link" data-tooltip="Sobre">
+            <i class="bi bi-person"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#tecnologias" class="nav-link" data-tooltip="Tecnologias">
+            <i class="bi bi-code-slash"></i>
+            <span>Tecnologias</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#projetos" class="nav-link" data-tooltip="Projetos">
+            <i class="bi bi-collection"></i>
+            <span>Projetos</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#contato" class="nav-link" data-tooltip="Contato">
+            <i class="bi bi-chat-dots"></i>
+            <span>Contato</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="footer-aside">
+        <button class="btn-menu" id="btn-theme" aria-label="Alternar tema" data-tooltip="Alternar tema">
+          <i class="bi bi-circle-half"></i>
+        </button>
+      </div>
+    </nav>
+  </aside> <!-- barra-lateral -->
+
+  <main class="content-wrapper">
+
+    <header class="header-page">
+      <h1>Vinícius Gall Paes Leme</h1>
+      <p>Programador <span>front-end</span></p>
+    </header>
+
+    <section id="sobre" class="sobre">
+      <div class="sobre-conteudo">
+        <img src="./assets/1722978666325.jpg" alt="Foto de Vinícius Paes Leme" class="sobre-img">
+
+        <div class="sobre-texto">
+          <h2>Sobre mim</h2>
+          <p>
+            Formado em Análise e Desenvolvimento de Software, meu foco está em me tornar
+            um desenvolvedor front-end sólido, não só no código, mas na experiência que
+            ele entrega. Além da formação, invisto continuamente em cursos de programação
+            e na leitura de livros técnicos, porque acredito que tecnologia muda rápido
+            demais pra depender só do que aprendi na faculdade. Essa busca constante já
+            resultou em projetos como o <span>Fluxy Home</span>, uma aplicação full-stack
+            completa, e o <span>Raízes do Nordeste</span>, um sistema de delivery com
+            cardápio, pedidos e fidelidade.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tecnologias" class="tecnologias">
+      <h2>Tecnologias</h2>
+      <p>Ferramentas e linguagens que uso no dia a dia para construir interfaces.</p>
+
+      <div class="tech-grid">
+        <div class="tech-card" data-titulo="HTML5"
+          data-desc="É a linguagem que dá estrutura a qualquer página da internet, como o esqueleto de uma casa, define onde ficam os textos, imagens e botões.">
+          <i class="devicon-html5-plain colored"></i>
+          <span>HTML5</span>
+        </div>
+
+        <div class="tech-card" data-titulo="CSS3"
+          data-desc="Responsável pela aparência do site, cores, espaçamentos, fontes. Se o HTML é o esqueleto, o CSS é a decoração e o acabamento.">
+          <i class="devicon-css3-plain colored"></i>
+          <span>CSS3</span>
+        </div>
+
+        <div class="tech-card" data-titulo="JavaScript"
+          data-desc="Traz interatividade ao site, é o que faz um botão reagir ao clique, um menu abrir e fechar, ou uma animação acontecer.">
+          <i class="devicon-javascript-plain colored"></i>
+          <span>JavaScript</span>
+        </div>
+
+        <div class="tech-card" data-titulo="TypeScript"
+          data-desc="Uma versão do JavaScript com regras extras de segurança, que ajuda a evitar erros antes mesmo do código rodar.">
+          <i class="devicon-typescript-plain colored"></i>
+          <span>TypeScript</span>
+        </div>
+
+        <div class="tech-card" data-titulo="React"
+          data-desc="Uma ferramenta para construir interfaces de forma organizada, reaproveitando pedaços de tela em várias partes do site.">
+          <i class="devicon-react-original colored"></i>
+          <span>React</span>
+        </div>
+
+        <div class="tech-card" data-titulo="Next.js"
+          data-desc="Um conjunto de ferramentas construído sobre o React que deixa sites mais rápidos e prontos para aparecer bem no Google.">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js"
+            class="tech-icon-svg">
+          <span>Next.js</span>
+        </div>
+
+        <div class="tech-card" data-titulo="Sass"
+          data-desc="Uma versão turbinada do CSS, que permite organizar os estilos do site de forma mais prática e reaproveitável.">
+          <i class="devicon-sass-original colored"></i>
+          <span>Sass</span>
+        </div>
+
+        <div class="tech-card" data-titulo="Bootstrap"
+          data-desc="Um conjunto pronto de componentes visuais que agiliza a criação de sites responsivos.">
+          <i class="devicon-bootstrap-plain colored"></i>
+          <span>Bootstrap</span>
+        </div>
+
+        <div class="tech-card" data-titulo="Git"
+          data-desc="Um sistema que guarda o histórico de todas as versões de um projeto, permitindo voltar no tempo sem medo de perder nada.">
+          <i class="devicon-git-plain colored"></i>
+          <span>Git</span>
+        </div>
+
+        <div class="tech-card" data-titulo="GitHub"
+          data-desc="Uma plataforma online onde o código dos projetos fica guardado e pode ser compartilhado e acessado por qualquer pessoa.">
+          <i class="devicon-github-original"></i>
+          <span>GitHub</span>
+        </div>
+      </div> <!-- tech-grid -->
+
+      <div class="tech-info" id="tech-info">
+        <p class="tech-info-placeholder" id="tech-info-placeholder">Clique em uma tecnologia para saber mais.</p>
+        <div class="tech-info-conteudo" id="tech-info-conteudo">
+          <h3 id="tech-info-titulo"></h3>
+          <p id="tech-info-desc"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+      <h2>Projetos</h2>
+      <p>Aplicações que desenvolvi colocando em prática o que aprendo.</p>
+
+      <div class="projetos-grid">
+        <article class="projeto-card">
+          <div class="projeto-img">
+            <img
+              src="https://api.microlink.io/?url=https://fluxy-home.onrender.com&screenshot=true&meta=false&embed=screenshot.url"
+              alt="Prévia do projeto Fluxy Home">
+          </div>
+          <div class="projeto-info">
+            <h3>Fluxy Home</h3>
+            <p>Aplicação full-stack com autenticação, dashboard de estatísticas e feedback da comunidade, voltada para a
+              região de Nova Iguaçu, RJ.</p>
+            <div class="projeto-tags">
+              <span>Node.js</span>
+              <span>MySQL</span>
+              <span>Bootstrap</span>
+            </div>
+            <div class="projeto-links">
+              <a href="https://fluxy-home.onrender.com" target="_blank" rel="noopener">
+                <i class="bi bi-box-arrow-up-right"></i> Ver projeto
+              </a>
+              <a href="https://github.com/23-ViniciusPaesLeme/fluxy-home" target="_blank" rel="noopener">
+                <i class="bi bi-github"></i> Código-fonte
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="projeto-card">
+          <div class="projeto-img">
+            <img
+              src="https://api.microlink.io/?url=https://23-viniciuspaesleme.github.io/raizes-do-nordeste/&screenshot=true&meta=false&embed=screenshot.url"
+              alt="Prévia do projeto Raízes do Nordeste">
+          </div>
+          <div class="projeto-info">
+            <h3>Raízes do Nordeste</h3>
+            <p>Sistema de delivery com cardápio por região, carrinho de pedidos e programa de fidelidade. Trabalho final
+              de Front-End na UNINTER.</p>
+            <div class="projeto-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="projeto-links">
+              <a href="https://23-viniciuspaesleme.github.io/raizes-do-nordeste/" target="_blank" rel="noopener">
+                <i class="bi bi-box-arrow-up-right"></i> Ver projeto
+              </a>
+              <a href="https://github.com/23-ViniciusPaesLeme/raizes-do-nordeste" target="_blank" rel="noopener">
+                <i class="bi bi-github"></i> Código-fonte
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="projeto-card projeto-card-mais">
+          <div class="projeto-img projeto-img-mais">
+            <i class="bi bi-hourglass-split"></i>
+          </div>
+          <div class="projeto-info">
+            <h3>Mais projetos em breve</h3>
+            <p>Estou sempre construindo algo novo. Volte em breve para conferir os próximos trabalhos.</p>
+          </div>
+        </article>
+        
+      </div>
+    </section>
+
+        <section id="contato" class="contato">
+      <h2>Contato</h2>
+      <p>Vamos conversar? Estou disponível pelos canais abaixo.</p>
+ 
+      <div class="contato-grid">
+        <a href="https://www.linkedin.com/in/viniciuspaeslemedev/" target="_blank" rel="noopener" class="contato-card">
+          <i class="bi bi-linkedin"></i>
+          <div>
+            <h3>LinkedIn</h3>
+            <p>viniciuspaeslemedev</p>
+          </div>
+        </a>
+ 
+        <a href="https://github.com/23-ViniciusPaesLeme" target="_blank" rel="noopener" class="contato-card">
+          <i class="bi bi-github"></i>
+          <div>
+            <h3>GitHub</h3>
+            <p>23-ViniciusPaesLeme</p>
+          </div>
+        </a>
+ 
+        <a href="mailto:vpdh.paesleme@gmail.com" class="contato-card" id="email-link" data-email="vpdh.paesleme@gmail.com">
+          <i class="bi bi-envelope"></i>
+          <div>
+            <h3>E-mail</h3>
+            <p id="email-texto">vpdh.paesleme@gmail.com</p>
+          </div>
+        </a>
+ 
+        <a href="https://wa.me/5521993693908?text=Ol%C3%A1%2C%20vi%20seu%20portf%C3%B3lio!" target="_blank" rel="noopener" class="contato-card">
+          <i class="bi bi-whatsapp"></i>
+          <div>
+            <h3>WhatsApp</h3>
+            <p>+55 21 99369-3908</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+        <footer class="footer-page">
+      <div class="footer-topo">
+        <p class="footer-assinatura"><span>&lt;/&gt;</span> feito por Vinícius Gall Paes Leme</p>
+ 
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/viniciuspaeslemedev/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="https://github.com/23-ViniciusPaesLeme" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="bi bi-github"></i>
+          </a>
+          <a href="mailto:vpdh.paesleme@gmail.com" aria-label="E-mail">
+            <i class="bi bi-envelope"></i>
+          </a>
+          <a href="https://wa.me/5521993693908" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+          </a>
+        </div>
+ 
+        <a href="#" class="footer-topo-btn" aria-label="Voltar ao topo">
+          <i class="bi bi-arrow-up"></i>
+        </a>
+      </div>
+ 
+      <div class="footer-linha"></div>
+ 
+      <p class="footer-copy">&copy; <span id="ano-atual"></span> Vinícius Gall Paes Leme. Todos os direitos reservados.</p>
+    </footer>
+
+  </main>
+
+
+
+  <script src="./js/index.js"></script>
+
+</body>
+
+</html>
